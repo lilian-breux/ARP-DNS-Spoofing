@@ -1,0 +1,8 @@
+{
+  "mode": "blacklist",
+  "domains": ["lilian-hive.com","www.lilian-hive.com"],
+  "attacker_ip": "172.16.101.2",
+  "upstream_dns": "172.16.101.4",
+  "forward_non_target": false,
+  "log_file": "dns_spoof.log"
+}

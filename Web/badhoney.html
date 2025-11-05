@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>BadHoney — Bold & Raw</title>
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --bg: #fff8f8;
+        --cream: #fff1f1;
+        --accent: #e11d48;
+        /* primary red */
+        --accent-2: #f43f5e;
+        /* secondary red */
+        --text-900: #221b1c;
+        --muted: #6b5e61;
+        --card: #ffffff;
+        --radius: 12px;
+        --glass:
+          rgba(255, 255, 255, 0.6);
+        --shadow: 0 6px 18px rgba(128, 18, 33, 0.14);
+        --max-width: 1100px;
+      }
+
+      * {
+        box-sizing: border-box
+      }
+
+      html,
+      body {
+        height: 100%
+      }
+
+      body {
+        margin: 0;
+        font-family: "Montserrat", system-ui, -apple-system, "Segoe UI",
+          Roboto, "Helvetica Neue", Arial;
+        background:
+          linear-gradient(180deg, #fff9f9 0%, #ffecec 100%);
+        color: var(--text-900);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        line-height: 1.45;
+        padding: 32px 20px;
+        display: flex;
+        justify-content: center;
+      }
+
+      .container {
+        width: 100%;
+        max-width: var(--max-width)
+      }
+
+      /* Header / Nav */
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        margin-bottom: 28px
+      }
+
+      .brand {
+        display: flex;
+        gap: 12px;
+        align-items: center;
+        text-decoration: none;
+        color: var(--text-900)
+      }
+
+      .logo {
+        width: 56px;
+        height: 56px;
+        border-radius: 12px;
+        background: linear-gradient(135deg, var(--accent), var(--accent-2));
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-weight: 700;
+        box-shadow: var(--shadow);
+        flex-shrink: 0
+      }
+
+      .brand h1 {
+        font-family: "Playfair Display",
+          serif;
+        font-size: 18px;
+        margin: 0;
+        line-height: 1
+      }
+
+      .brand p {
+        margin: 0;
+        font-size: 12px;
+        color: var(--muted)
+      }
+
+      nav {
+        display: flex;
+        gap: 14px;
+        align-items: center;
+        flex-wrap: wrap
+      }
+
+      nav a {
+        text-decoration: none;
+        color: var(--text-900);
+        font-weight: 600;
+        padding: 8px 12px;
+        border-radius: 8px
+      }
+
+      nav a.cta {
+        background: linear-gradient(90deg, var(--accent), var(--accent-2));
+        color: white;
+        box-shadow:
+          0 6px 16px rgba(225, 29, 72, 0.22)
+      }
+
+      /* Hero */
+      .hero {
+        background: radial-gradient(circle at 10% 10%,
+            rgba(244, 63, 94, 0.08), transparent 10%), linear-gradient(180deg,
+            rgba(255, 238, 240, 0.7), rgba(255, 245, 246, 0.7));
+        border-radius: var(--radius);
+        padding: 36px;
+        display: grid;
+        grid-template-columns: 1fr 420px;
+        gap: 30px;
+        align-items: center;
+        box-shadow:
+          var(--shadow);
+        margin-bottom: 28px
+      }
+
+      .hero .eyebrow {
+        font-size: 12px;
+        color: var(--muted);
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase
+      }
+
+      .hero h2 {
+        margin: 10px 0 12px 0;
+
+        font-family: "Playfair Display",serif;font-size:36px;line-height:1.05;color:#1f1a1b} .hero 
+        p.lead {
+          color: var(--muted);
+          margin: 0 0 18px 0;
+          max-width: 54ch
+        }
+
+        .hero .actions {
+          display: flex;
+          gap: 12px;
+          flex-wrap: wrap
+        }
+
+        .btn {
+          padding: 12px 18px;
+          border-radius: 10px;
+          border: 0;
+          cursor: pointer;
+          font-weight: 600;
+          transition: transform .18s ease, box-shadow .18s ease, opacity .12s
+        }
+
+        .btn:active {
+          transform: translateY(1px)
+        }
+
+        .btn-primary {
+          background: linear-gradient(90deg, var(--accent), var(--accent-2));
+          color: white;
+          box-shadow:
+            0 8px 20px rgba(244, 63, 94, 0.22)
+        }
+
+        .btn-ghost {
+          background: transparent;
+          color: var(--text-900);
+          box-shadow:
+            inset 0 0 0 1px rgba(34, 27, 28, 0.08)
+        }
+
+        /* Hero right - product 
+    highlight */
+        .product-card {
+          background:
+            linear-gradient(180deg, #fff, #fff5f6);
+          border-radius: 12px;
+          padding: 18px;
+          display: flex;
+          gap: 12px;
+          align-items: center;
+          box-shadow:
+            0 10px 24px rgba(128, 18, 33, 0.10)
+        }
+
+        .jar {
+          width: 110px;
+          height: 110px;
+          border-radius: 14px;
+          background: linear-gradient(180deg, #ff8aa3, #e11d48);
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          box-shadow:
+            0 8px 18px rgba(225, 29, 72, 0.22);
+          position: relative;
+          flex-shrink: 0
+        }
+
+        .jar::after {
+          content: "";
+          position: absolute;
+          width: 70px;
+          height: 22px;
+          border-radius: 6px;
+          bottom: 10px;
+          background: rgba(255, 255, 255, 0.12);
+          transform: rotate(-12deg)
+        }
+
+        .product-card h4 {
+          margin: 0;
+          font-size: 16px
+        }
+
+        .product-card p {
+          margin: 6px 0 0 0;
+          color: var(--muted);
+          font-size: 13px
+        }
+
+        /* Products grid */
+        section.products {
+          margin-bottom: 28px
+        }
+
+        .grid {
+          display: grid;
+          grid-template-columns: repeat(3, 1fr);
+          gap: 18px
+        }
+
+        .card {
+          background: var(--card);
+          border-radius: 12px;
+          padding: 16px;
+          box-shadow:
+            var(--shadow);
+          transition: transform .18s ease, box-shadow .18s ease
+        }
+
+        .card:hover {
+          transform: translateY(-6px);
+          box-shadow: 0 18px 40px rgba(128, 18, 33, 0.16)
+        }
+
+        .card img {
+          width: 100%;
+          height: 160px;
+          object-fit: cover;
+          border-radius: 10px;
+          margin-bottom: 12px
+        }
+
+        .card h3 {
+          margin: 0 0 8px 0;
+          font-size: 16px
+        }
+
+        .price {
+          font-weight: 700;
+          color: var(--accent)
+        }
+
+        .meta {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          margin-top: 12px
+        }
+
+        /* About & testimonials */
+        .two-col {
+          display: grid;
+          grid-template-columns: 1fr 380px;
+          gap: 20px;
+          margin-bottom: 28px
+        }
+
+        .about p {
+          color: var(--muted)
+        }
+
+        .testimonial {
+          background: linear-gradient(180deg, #fff, #ffe9ec);
+          padding: 16px;
+          border-radius: 12px;
+          box-shadow: var(--shadow)
+        }
+
+        .testimonial p {
+          margin: 0 0 8px 0;
+          color: var(--text-900)
+        }
+
+        .testimonial small {
+          color: var(--muted)
+        }
+
+        /* Contact form */
+        form.contact {
+          background: linear-gradient(180deg, #fff, #fff2f4);
+          padding: 18px;
+          border-radius: 12px;
+          box-shadow: var(--shadow);
+          display: f lex;
+          flex-direction: column;
+          gap: 10px
+        }
+
+        label {
+          font-size: 13px;
+          font-weight: 600;
+          color: var(--text-900)
+        }
+
+        input[type="text"],
+        input[type="email"],
+        textarea {
+          padding: 10px;
+          border-radius: 8px;
+          border: 1px solid rgba(34, 27, 28, 0.08);
+          font-size: 14px;
+          outline: none
+        }
+
+        input:focus,
+        textarea:focus {
+          box-shadow: 0 6px 18px rgba(244, 63, 94, 0.18);
+          border-color: rgba(225, 29, 72, 0.32)
+        }
+
+        textarea {
+          min-height: 120px;
+          resize: vertical
+        }
+
+        footer {
+          margin-top: 28px;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          gap: 12px;
+          color: var(--muted);
+          font-size: 13px
+        }
+
+        /* Responsive */
+        @media (max-width:980px) {
+          .hero {
+            grid-template-columns: 1fr
+          }
+
+          .two-col {
+            grid-template-columns: 1fr
+          }
+
+          .grid {
+            grid-template-columns:
+              repeat(2, 1fr)
+          }
+        }
+
+        @media (max-width:640px) {
+          header {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 12px
+          }
+
+          nav {
+            width: 100%;
+            display: flex;
+            justify-content: spac e-between
+          }
+
+          .grid {
+            grid-template-columns: 1fr
+          }
+
+          .hero {
+            padding: 20px
+          }
+
+          .jar {
+            width: 92px;
+            height: 92px
+          }
+        }
+
+        /* small utilities */
+        .muted {
+          color: var(--muted)
+        }
+
+        .small {
+          font-size: 13px
+        }
+    </style>
+  </head>
+  <body>
+    <div class="container" role="main">
+      <header>
+        <a class="brand" href="#" aria-label="BadHoney home">
+          <div class="logo" aria-hidden="true">BH</div>
+          <div>
+            <h1>BadHoney</h1>
+            <p>Bold & raw • Small-batch</p>
+          </div>
+        </a>
+        <nav aria-label="Main navigation">
+          <a href="#products">Products</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+          <a class="cta" href="#products">Shop Now</a>
+        </nav>
+      </header>
+      <section class="hero" aria-labelledby="hero-title">
+        <div>
+          <div class="eyebrow">Naturally unfiltered</div>
+          <h2 id="hero-title">Small-batch honey — crafted with nerve</h2>
+          <p class="lead">Distinct, raw, and characterful honey. Taste bold floral notes and a clean finish from carefully tended hives.</p>
+          <div class="actions">
+            <button class="btn btn-primary" onclick="document.location='#products'">Shop Bestsellers</button>
+            <button class="btn btn-ghost" onclick="document.location='#about'">Our Story</button>
+          </div>
+        </div>
+        <aside aria-label="Featured product">
+          <div class="product-card" role="article">
+            <div class="jar" aria-hidden="true">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 3c1.1 0 2 .9 2 2v1h-4V5c0-1.1.9-2 2-2z" fill="white" />
+                <path d="M7 9s-1 0-2 1-1 2-1 3 1 2 2 2h1" opacity="0.18" fill="#fff" />
+                <path d="M17 9s1 0 2 1 1 2 1 
+              3-1 2-2 2h-1" opacity="0.18" fill="#fff" />
+                <circle cx="12" cy="13.5" r="3" fill="white" />
+              </svg>
+            </div>
+            <div>
+              <h4>Crimson Bloom — 250g</h4>
+              <p>Vibrant and smooth with bright floral notes.</p>
+              <div class="small muted">Origin: Signature BadHoney lot</div>
+            </div>
+          </div>
+        </aside>
+      </section>
+      <section id="products" class="products">
+        <h2 style="font-family:'Playfair Display',serif;margin:0 0 12px 
+      0;">Our Products</h2>
+        <p class="muted small" style="margin:0 0 
+      16px 0">Raw, single-origin, and richly flavored honey varieties.</p>
+        <div class="grid" role="list">
+          <article class="card" role="listitem" aria-label="Wildflower 
+        honey 250g">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=800&auto=format&fit=crop" alt="Jar of honey on wooden board">
+            <h3>Wildflower Honey — 250g</h3>
+            <div class="small muted">Single-origin • Raw</div>
+            <div class="meta">
+              <div class="price">€9.50</div>
+              <button class="btn 
+            btn-primary">Add</button>
+            </div>
+          </article>
+          <article class="card" role="listitem" aria-label="Lavender honey 500g">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=800&auto=format&fit=crop" alt="Lavender honey jar">
+            <h3>Lavender Honey — 500g</h3>
+            <div class="small muted">Smooth, aromatic</div>
+            <div class="meta">
+              <div class="price">€14.00</div>
+              <button class="btn 
+            btn-primary">Add</button>
+            </div>
+          </article>
+          <article class="card" role="listitem" aria-label="Chestnut honey 250g">
+            <img src="https://images.unsplash.com/photo-1506806732259-39c2d0268443?q=80&w=800&auto=format&fit=crop" alt="Chestnut honey jar">
+            <h3>Chestnut Honey — 250g</h3>
+            <div class="small muted">Rich, dark • Forest</div>
+            <div class="meta">
+              <div class="price">€11.00</div>
+              <button class="btn 
+            btn-primary">Add</button>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="two-col" id="about" aria-labelledby="about-title">
+        <div class="about">
+          <h2 id="about-title" style="font-family:'Playfair Display',serif;margin-top:0">About BadHoney</h2>
+          <p>We’re a small collective focused on ethical beekeeping and bold flavors. Our honey is cold-extracted, unblended, and bottled in limited runs.</p>
+          <p class="muted">No additives, no shortcuts — just naturally raw honey with character.</p>
+        </div>
+        <aside>
+          <div class="testimonial" aria-labelledby="testi-title">
+            <h3 id="testi-title" style="margin:0 0 8px 
+          0;font-size:16px">Customer favorite</h3>
+            <p>“Bright, floral, and unforgettable. A spoonful of summer.”</p>
+            <small>— K. Rivera, Verified buyer</small>
+          </div>
+        </aside>
+      </section>
+      <section id="contact" style="margin-bottom:28px;">
+        <h2 style="font-family:'Playfair Display',serif;margin:0 0 12px 
+      0">Get in touch</h2>
+        <div style="display:grid;grid-template-columns:1fr 
+      360px;gap:20px;margin-top:12px;">
+          <form class="contact" onsubmit="event.preventDefault(); 
+        alert('Thanks — demo form only.');" aria-label="Contact 
+        form">
+            <div>
+              <label for="name">Name</label>
+              <input id="name" type="text" placeholder="Your name" required>
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input id="email" type="email" placeholder="you@domain.com" required>
+            </div>
+            <div>
+              <label for="message">Message</label>
+              <textarea id="message" placeholder="Questions about our honey, 
+            wholesale orders, or farm visits"></textarea>
+            </div>
+            <div style="display:flex;gap:10px;margin-top:6px;">
+              <button class="btn btn-primary" type="submit">Send Message</button>
+              <button class="btn btn-ghost" type="reset">Reset</button>
+            </div>
+          </form>
+          <div style="display:flex;flex-direction:column;gap:12px;justify-content:center;">
+            <div style="background:var(--cream);padding:14px;border-radius:12px;box-shadow:var(--shadow)">
+              <strong>Visit</strong>
+              <div class="muted small">BadHoney — 123 Demo Street</div>
+            </div>
+            <div style="background:var(--cream);padding:14px;border-radius:12px;box-shadow:var(--shadow)">
+              <strong>Hours</strong>
+              <div class="muted small">Mon — Fri: 9am — 5pm • Sat: 10am — 2pm</div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <footer>
+        <div>© <span id="year"></span> BadHoney • All rights reserved </div>
+        <div class="muted small">Demo site • Not affiliated with any brand</div>
+      </footer>
+    </div>
+    <script>
+      document.getElementById('year').textContent = new
+      Date().getFullYear();
+      (function() {
+        function handleFirstTab(e) {
+          if (e.key === 'Tab') {
+            document.body.classList.add('user-is-tabbing');
+            window.removeEventListener('keydown', handleFirstTab);
+          }
+        }
+        window.addEventListener('keydown', handleFirstTab);
+      })();
+    </script>
+  </body>
+</html>

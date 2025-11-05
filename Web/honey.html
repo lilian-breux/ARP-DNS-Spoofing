@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lilian’s Hive — Pure French Honey</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="container" role="main">
+    <header>
+      <a class="brand" href="#" aria-label="Lilian’s Hive home">
+        <div class="logo" aria-hidden="true">LH</div>
+        <div>
+          <h1>Lilian’s Hive</h1>
+          <p>Pure French honey • Small-batch</p>
+        </div>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="cta" href="#products">Shop Now</a>
+      </nav>
+    </header>
+
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <div class="eyebrow">From the heart of France</div>
+        <h2 id="hero-title">Small-batch honey — harvested with care</h2>
+        <p class="lead">Authentic French honey, raw and minimally processed. Taste the richness of Provence, Normandy and wildflower meadows from local hives.</p>
+        <div class="actions">
+          <button class="btn btn-primary" onclick="document.location='#products'">Shop Bestsellers</button>
+          <button class="btn btn-ghost" onclick="document.location='#about'">Our Story</button>
+        </div>
+      </div>
+
+      <aside aria-label="Featured product">
+        <div class="product-card" role="article">
+          <div class="jar" aria-hidden="true">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 3c1.1 0 2 .9 2 2v1h-4V5c0-1.1.9-2 2-2z" fill="white"/>
+              <path d="M7 9s-1 0-2 1-1 2-1 3 1 2 2 2h1" opacity="0.18" fill="#fff"/>
+              <path d="M17 9s1 0 2 1 1 2 1 3-1 2-2 2h-1" opacity="0.18" fill="#fff"/>
+              <circle cx="12" cy="13.5" r="3" fill="white"/>
+            </svg>
+          </div>
+          <div>
+            <h4>Wildflower Gold — 250g</h4>
+            <p>Fragrant, smooth, floral notes — pure French countryside flavor.</p>
+            <div class="small muted">From: Lilian’s Apiary — Provence, France</div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="products" class="products">
+      <h2 style="font-family:'Playfair Display',serif;margin:0 0 12px 0;">Our Products</h2>
+      <p class="muted small" style="margin:0 0 16px 0">Taste the best of French beekeeping — raw, single-origin, and floral honey varieties.</p>
+
+      <div class="grid" role="list">
+        <article class="card" role="listitem" aria-label="Wildflower honey 250g">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=800&auto=format&fit=crop" alt="Jar of honey on wooden board">
+          <h3>Wildflower Honey — 250g</h3>
+          <div class="small muted">Single-origin • Raw • French</div>
+          <div class="meta">
+            <div class="price">€9.50</div>
+            <button class="btn btn-primary">Add</button>
+          </div>
+        </article>
+
+        <article class="card" role="listitem" aria-label="Lavender honey 500g">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=800&auto=format&fit=crop" alt="Lavender honey jar">
+          <h3>Lavender Honey — 500g</h3>
+          <div class="small muted">Smooth, aromatic • Provence</div>
+          <div class="meta">
+            <div class="price">€14.00</div>
+            <button class="btn btn-primary">Add</button>
+          </div>
+        </article>
+
+        <article class="card" role="listitem" aria-label="Chestnut honey 250g">
+          <img src="https://images.unsplash.com/photo-1506806732259-39c2d0268443?q=80&w=800&auto=format&fit=crop" alt="Chestnut honey jar">
+          <h3>Chestnut Honey — 250g</h3>
+          <div class="small muted">Rich, dark • Forest honey</div>
+          <div class="meta">
+            <div class="price">€11.00</div>
+            <button class="btn btn-primary">Add</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="two-col" id="about" aria-labelledby="about-title">
+      <div class="about">
+        <h2 id="about-title" style="font-family:'Playfair Display',serif;margin-top:0">About Lilian’s Hive</h2>
+        <p>We are a small family-run apiary in France, devoted to ethical beekeeping and the preservation of biodiversity. Our bees forage lavender, acacia, and wildflower fields, producing honey that reflects the unique terroir of the French countryside.</p>
+        <p class="muted">Our honey is harvested in small batches, cold-extracted, and never blended — just as nature intended.</p>
+      </div>
+
+      <aside>
+        <div class="testimonial" aria-labelledby="testi-title">
+          <h3 id="testi-title" style="margin:0 0 8px 0;font-size:16px">Customer favorite</h3>
+          <p>"Authentic French flavor — floral, light, and simply delicious. Tastes like summer in Provence!"</p>
+          <small>— Nora L., Verified buyer</small>
+        </div>
+      </aside>
+    </section>
+
+    <section id="contact" style="margin-bottom:28px;">
+      <h2 style="font-family:'Playfair Display',serif;margin:0 0 12px 0">Get in touch</h2>
+      <div style="display:grid;grid-template-columns:1fr 360px;gap:20px;margin-top:12px;">
+        <form class="contact" onsubmit="event.preventDefault(); alert('Merci — this is a demo form.');" aria-label="Contact form">
+          <div>
+            <label for="name">Name</label>
+            <input id="name" type="text" placeholder="Your name" required>
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="you@domain.com" required>
+          </div>
+          <div>
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Questions about our honey, wholesale orders, or farm visits"></textarea>
+          </div>
+          <div style="display:flex;gap:10px;margin-top:6px;">
+            <button class="btn btn-primary" type="submit">Send Message</button>
+            <button class="btn btn-ghost" type="reset">Reset</button>
+          </div>
+        </form>
+
+        <div style="display:flex;flex-direction:column;gap:12px;justify-content:center;">
+          <div style="background:var(--cream);padding:14px;border-radius:12px;box-shadow:var(--shadow)">
+            <strong>Visit us</strong>
+            <div class="muted small">Lilian’s Apiary — 123 Rue du Miel, Provence, France</div>
+          </div>
+          <div style="background:var(--cream);padding:14px;border-radius:12px;box-shadow:var(--shadow)">
+            <strong>Hours</strong>
+            <div class="muted small">Mon — Fri: 9am — 5pm • Sat: 10am — 2pm</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>© <span id="year"></span> Lilian’s Hive • All rights reserved</div>
+      <div class="muted small">Made with love — pure French honey</div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    (function(){
+      function handleFirstTab(e) {
+        if (e.key === 'Tab') {
+          document.body.classList.add('user-is-tabbing');
+          window.removeEventListener('keydown', handleFirstTab);
+        }
+      }
+      window.addEventListener('keydown', handleFirstTab);
+    })();
+  </script>
+</body>
+</html>

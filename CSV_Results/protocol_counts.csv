@@ -1,0 +1,10 @@
+protocol,packet_count
+DNS,988
+TCP,85
+ARP,62
+ICMP,26
+SSH,17
+DATA,6
+HTTP,2
+DATA-TEXT-LINES,2
+MDNS,2

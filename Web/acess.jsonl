@@ -1,0 +1,16 @@
+{
+  "ts_utc": "2025-11-04T13:13:50Z",
+  "ip": "172.16.101.8",
+  "port": 55952,
+  "rdns": null,
+  "method": "GET",
+  "path": "/",
+  "protocol": "HTTP/1.0",
+  "status": 200,
+  "bytes": 13369,
+  "duration_ms": 7,
+  "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:140.0) Gecko/20100101 Firefox/140.0",
+  "referer": null,
+  "xff": null,
+  "accept_language": "en-US,en;q=0.5"
+}
